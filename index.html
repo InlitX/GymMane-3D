@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es" data-desc-es="La nueva biblioteca de ejercicios en 3D de GymMane. Gira el cuerpo, acércate y dime qué te parece." data-desc-en="The new 3D exercise library for GymMane. Turn the body, get close and tell me what you think.">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>GymMane 3D</title>
+<meta name="description" content="The new 3D exercise library for GymMane. Turn the body, get close and tell me what you think." />
+<meta property="og:title" content="GymMane 3D" />
+<meta property="og:description" content="The new 3D exercise library for GymMane. Turn the body, get close and tell me what you think." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://inlitx.github.io/GymMane-3D/assets/squat.webp" />
+<meta name="theme-color" content="#0A0908" />
+<link rel="icon" href="assets/icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/base.css" />
+<link rel="stylesheet" href="css/page.css" />
+</head>
+<body>
+<a class="skip" href="#top"><span data-l="es">Saltar al contenido</span><span data-l="en">Skip to content</span></a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="https://inlitx.github.io/GymMane/"><img src="assets/icon.png" alt="" /><b>GymMane</b></a>
+    <div class="nav-links">
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="btn-nav" href="https://github.com/InlitX/GymMane-3D" aria-label="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span>GitHub</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="wrap d3-head">
+  <span class="d3-tag"><span data-l="es">Biblioteca de ejercicios, beta</span><span data-l="en">Exercise library, beta</span></span>
+  <h1>GymMane 3D</h1>
+  <p class="lead"><span data-l="es">Mira cada ejercicio desde donde quieras y tan cerca como necesites.</span><span data-l="en">See every exercise from any side, as close as you need.</span></p>
+</section>
+
+<div class="d3-stage" id="stage">
+  <img src="assets/poster.webp" width="960" height="1580" alt="" />
+  <div class="d3-open">
+    <button class="btn btn-primary" id="open3d" type="button"><span data-l="es">Ver en 3D</span><span data-l="en">See it in 3D</span></button>
+    <small><span data-l="es">Descarga unos 11 MB</span><span data-l="en">Downloads about 11 MB</span></small>
+  </div>
+</div>
+<p class="d3-hint wrap"><span data-l="es">Arrastra para girarlo y pellizca o usa la rueda para acercarte. Los tres movimientos son de prueba.</span><span data-l="en">Drag to turn it, pinch or scroll to get closer. The three movements are just tests.</span></p>
+
+<div class="wrap d3-text prose">
+<div data-l="es">
+  <h2>¿Qué es esto?</h2>
+  <p>GymMane ha avanzado mucho, y creo que lo que más le falta por pulir es la biblioteca de ejercicios. Siempre dije que la mejoraría con dibujos, y pensaba que sería más fácil. Pero no sé dibujar, y las bibliotecas buenas que encontré piden una licencia que una app gratis no puede pagar. Ahí me quedé parado.</p>
+  <p>La que lleva ahora la app está bastante bien si ya sabes entrenar. Pero si estás empezando, ves un movimiento y te quedas con la duda de si lo estás haciendo bien.</p>
+  <p>Entonces pensé en cuál sería la mejor forma de enseñarlo, y la respuesta era un cuerpo en 3D: lo giras, te acercas y ves cada detalle, con el músculo que trabaja marcado en color.</p>
+
+  <div class="d3-trio">
+    <img src="assets/chest.webp" width="900" height="997" alt="El pecho marcado en color" loading="lazy" />
+    <img src="assets/squat.webp" width="900" height="997" alt="El cuerpo abajo en una sentadilla" loading="lazy" />
+    <img src="assets/back.webp" width="900" height="997" alt="La espalda marcada en color" loading="lazy" />
+  </div>
+
+  <h2>Cómo empezó</h2>
+  <p>Tampoco soy un experto en 3D, así que no empecé de cero. Partí de un cuerpo libre, Human Base Meshes de Blender Studio, y lo he ido puliendo de la cabeza a los pies, hasta el último dedo.</p>
+  <p>Y gracias a todos los que me pedisteis algo mejor, me pasasteis ideas y me fuisteis animando. Sin eso no me habría puesto.</p>
+
+  <h2>Cómo va</h2>
+  <p>Esta beta es solo el cuerpo. Todavía no hay ejercicios: los tres movimientos de arriba están para ver cómo se dobla, cómo agarra y cómo se marcan los músculos.</p>
+  <p>Tampoco está dentro de la app. Antes de dar ese paso quiero saber si os sirve y cuál sería la mejor forma de hacerlo. Si sale adelante, será gratis y funcionará sin internet, como todo lo demás.</p>
+
+  <div class="d3-ask">
+    <h2>Pruébalo y cuéntame</h2>
+    <p>Esto es una prueba y aún no hay nada decidido. Dime si ves algo mal en el cuerpo, si crees que encaja en GymMane o si te parece que sobra. Un «no lo necesito» también me ayuda.</p>
+    <p>Es un cambio grande, y me gustaría que lo decidiéramos entre todos.</p>
+    <a class="btn btn-primary" href="https://github.com/InlitX/GymMane/discussions">Dar mi opinión</a>
+  </div>
+
+  <div class="d3-credits">
+    <p>GymMane 3D: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Cuerpo: a partir de <a href="https://www.blender.org/download/demo-files/">Human Base Meshes</a> de Blender Studio (CC0), modificado. Pantalón: basado en <a href="https://sketchfab.com/3d-models/short-beige-0c8df5efed3d4bcf93ab2ca341cd34cb">SHORT BEIGE</a> de NairoDraw (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), modificado. Movimiento: basado en <a href="https://github.com/facebookresearch/MHR">MHR</a> de Meta (Apache 2.0). Visor: <a href="https://threejs.org">three.js</a> (MIT).</p>
+  </div>
+</div>
+
+<div data-l="en">
+  <h2>What is this?</h2>
+  <p>GymMane has come a long way, and I think the part that still needs the most work is the exercise library. I always said I'd improve it with drawings, and I thought it would be easier. But I can't draw, and the good libraries I found need a license that a free app can't pay for. So I got stuck there.</p>
+  <p>The one in the app now is pretty good if you already know how to train. But if you're just starting, you watch a movement and you're left wondering if you're doing it right.</p>
+  <p>So I thought about the best way to show it, and the answer was a 3D body: you turn it, get close and see every detail, with the working muscle highlighted in color.</p>
+
+  <div class="d3-trio">
+    <img src="assets/chest.webp" width="900" height="997" alt="The chest highlighted in color" loading="lazy" />
+    <img src="assets/squat.webp" width="900" height="997" alt="The body at the bottom of a squat" loading="lazy" />
+    <img src="assets/back.webp" width="900" height="997" alt="The back highlighted in color" loading="lazy" />
+  </div>
+
+  <h2>How it started</h2>
+  <p>I'm no 3D expert either, so I didn't start from scratch. I began with a free body, Human Base Meshes by Blender Studio, and I've been polishing it from head to toe, down to the last detail.</p>
+  <p>And thank you to everyone who asked for something better, sent me ideas and cheered me on. I wouldn't have started without that.</p>
+
+  <h2>Where it stands</h2>
+  <p>This beta is only the body. There are no exercises yet: the three movements above are there to show how it bends, how it grips and how the muscles light up.</p>
+  <p>It isn't in the app either. Before taking that step, I want to know if it's useful to you and what the best way to do it would be. If it goes ahead, it will be free and work without internet, like everything else.</p>
+
+  <div class="d3-ask">
+    <h2>Try it and tell me</h2>
+    <p>This is a test and nothing is decided yet. Tell me if something looks wrong with the body, if you think it fits in GymMane, or if you feel it doesn't belong. "I don't need it" helps too.</p>
+    <p>It's a big change, and I'd like us to decide it together.</p>
+    <a class="btn btn-primary" href="https://github.com/InlitX/GymMane/discussions">Share my opinion</a>
+  </div>
+
+  <div class="d3-credits">
+    <p>GymMane 3D: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Body: based on <a href="https://www.blender.org/download/demo-files/">Human Base Meshes</a> by Blender Studio (CC0), modified. Shorts: based on <a href="https://sketchfab.com/3d-models/short-beige-0c8df5efed3d4bcf93ab2ca341cd34cb">SHORT BEIGE</a> by NairoDraw (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), modified. Movement: based on <a href="https://github.com/facebookresearch/MHR">MHR</a> by Meta (Apache 2.0). Viewer: <a href="https://threejs.org">three.js</a> (MIT).</p>
+  </div>
+</div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap foot"><span>© 2026 InlitX</span></div>
+</footer>
+
+<script src="js/page.js"></script>
+</body>
+</html>
