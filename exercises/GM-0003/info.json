@@ -1,0 +1,15 @@
+{
+  "id": "GM-0003",
+  "name": {
+    "en": "Arms overhead",
+    "es": "Brazos arriba"
+  },
+  "muscles": {
+    "primary": [
+      "shoulders"
+    ],
+    "secondary": []
+  },
+  "equipment": [],
+  "status": "test"
+}

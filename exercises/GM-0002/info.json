@@ -1,0 +1,19 @@
+{
+  "id": "GM-0002",
+  "name": {
+    "en": "Dumbbell curl",
+    "es": "Curl con mancuernas"
+  },
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "equipment": [
+    "dumbbell"
+  ],
+  "status": "test"
+}
