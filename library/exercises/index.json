@@ -1,0 +1,53 @@
+[
+  {
+    "id": "GM-0001",
+    "name": {
+      "en": "Bodyweight squat",
+      "es": "Sentadilla sin peso"
+    },
+    "muscles": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "equipment": [],
+    "status": "test"
+  },
+  {
+    "id": "GM-0002",
+    "name": {
+      "en": "Dumbbell curl",
+      "es": "Curl con mancuernas"
+    },
+    "muscles": {
+      "primary": [
+        "biceps"
+      ],
+      "secondary": [
+        "forearms"
+      ]
+    },
+    "equipment": [
+      "dumbbell"
+    ],
+    "status": "test"
+  },
+  {
+    "id": "GM-0003",
+    "name": {
+      "en": "Arms overhead",
+      "es": "Brazos arriba"
+    },
+    "muscles": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "equipment": [],
+    "status": "test"
+  }
+]
