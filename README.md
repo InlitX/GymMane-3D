@@ -7,6 +7,12 @@ The 3D exercise library of [GymMane](https://github.com/InlitX/GymMane). One bod
 > [!IMPORTANT]
 > **GymMane 3D is in beta.** The body is here, and the three movements in it are just tests. The exercises come next.
 
+<p align="center">
+  <img src="images/chest.webp" width="32%" alt="The chest highlighted in color" />
+  <img src="images/squat.webp" width="32%" alt="The body at the bottom of a squat" />
+  <img src="images/back.webp" width="32%" alt="The back highlighted in color" />
+</p>
+
 ## How it's organized
 
 - `body`: the body and the shorts. The `.glb` file opens in Blender and other 3D programs.
