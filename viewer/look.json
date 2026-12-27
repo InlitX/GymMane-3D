@@ -1,0 +1,99 @@
+{
+  "nombre": "Estudio",
+  "fondo": "#0a0a0a",
+  "suelo": {
+    "color": "#202025",
+    "radio": 1.85,
+    "alfa": 0.9
+  },
+  "piel": {
+    "color": "#9c9ca0",
+    "rugosidad": 0.37,
+    "metal": 0.3,
+    "relieve": 0.8
+  },
+  "zona": {
+    "color": "#d8794f",
+    "luz": 0.05,
+    "fuerza": 1.0,
+    "web": {
+      "tono": 1.2,
+      "ganancia": 0.7,
+      "mezcla": 0.9
+    },
+    "tela": 0
+  },
+  "tela": {
+    "color": "#101013",
+    "rugosidad": 0.64
+  },
+  "exposicion": 1.0,
+  "ambiente": [
+    "#d7dfeb",
+    0.0285
+  ],
+  "clave": {
+    "pos": [
+      -1.0,
+      3.4,
+      1.7
+    ],
+    "fuerza": 1.075,
+    "color": "#fff6ee",
+    "angulo": 14.0
+  },
+  "tiras": [
+    {
+      "pos": [
+        -2.2,
+        1.1,
+        -1.15
+      ],
+      "tam": [
+        0.575,
+        3.2
+      ],
+      "luz": 17,
+      "color": "#eaf0ff"
+    },
+    {
+      "pos": [
+        2.2,
+        1.1,
+        -1.15
+      ],
+      "tam": [
+        0.575,
+        3.2
+      ],
+      "luz": 17,
+      "color": "#eaf0ff"
+    },
+    {
+      "pos": [
+        0.0,
+        3.2,
+        1.5
+      ],
+      "tam": [
+        1.5,
+        1.0
+      ],
+      "luz": 1.7,
+      "color": "#fff8f2"
+    },
+    {
+      "pos": [
+        2.0,
+        1.4,
+        2.6
+      ],
+      "tam": [
+        1.4,
+        1.8
+      ],
+      "luz": 0.3,
+      "color": "#ffffff"
+    }
+  ]
+}
